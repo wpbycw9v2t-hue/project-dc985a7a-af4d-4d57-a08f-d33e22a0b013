@@ -1,4 +1,5 @@
 # Robot City
-- [x] Create colorful city and fixed robot design.
-- [x] Add joystick, chase camera, building collisions, jump and laser.
-- [x] Check controls, menus, errors and phone layout.
+- [x] Right-side drag camera with isolated joystick and action buttons.
+- [x] Chasing drones, blaster hits, explosions and 10-coin rewards.
+- [x] Golden core collection, contact damage and gameplay HUD.
+- [x] Verify camera, combat, menus, touch controls and rendering budget.
