@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Robot City architecture
+- The game is built on three.js with the `3d-game` skill. Before any change to the game, its rendering or its performance, small fixes included, read that skill when it is in your skill list. Why: flicker, freezes and lag in a three.js scene have causes that the obvious fix misses.
+- Use direct Three.js inside a client-only React game shell; no additional game/rendering libraries. Why: the user requires simple code and Three.js only.
+- Keep movement and collision rules in pure TypeScript under src/game/sim and one animation stepper in the scene. Why: touch and keyboard must share tested rules.
