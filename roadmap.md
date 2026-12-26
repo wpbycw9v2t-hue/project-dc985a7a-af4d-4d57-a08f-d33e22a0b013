@@ -1,5 +1,6 @@
 # Robot City
-- [x] Right-side drag camera with isolated joystick and action buttons.
-- [x] Chasing drones, blaster hits, explosions and 10-coin rewards.
-- [x] Golden core collection, contact damage and gameplay HUD.
-- [x] Verify camera, combat, menus, touch controls and rendering budget.
+- [ ] Fix drone body collision, bounce and high-altitude dive attacks.
+- [ ] Separate handheld blaster and exact barrel-tip laser origin.
+- [ ] Levels, completion, Arabic main/pause/game-over menus.
+- [ ] Coin-funded color and upgrade shop with persistent progress.
+- [ ] Test attacks, controls, purchases, reloads and rendering budget.

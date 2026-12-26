@@ -16,11 +16,11 @@ export function blocked(x: number, z: number, boxes: Building[]) {
   return Math.abs(x) > 38 || Math.abs(z) > 43 || boxes.some(b => Math.abs(x - b.x) < b.w / 2 + RADIUS && Math.abs(z - b.z) < b.d / 2 + RADIUS);
 }
 export function jump(p: Player) { if (p.y <= 0.001) p.vy = 8; }
-export function step(p: Player, x: number, z: number, dt: number, boxes = buildings) {
+export function step(p: Player, x: number, z: number, dt: number, boxes = buildings, speed = SPEED) {
   dt = Math.min(dt, 0.05);
-  const nx = p.x + x * SPEED * dt;
+  const nx = p.x + x * speed * dt;
   if (!blocked(nx, p.z, boxes)) p.x = nx;
-  const nz = p.z + z * SPEED * dt;
+  const nz = p.z + z * speed * dt;
   if (!blocked(p.x, nz, boxes)) p.z = nz;
   if (Math.hypot(x, z) > 0.1) p.yaw = Math.atan2(x, z);
   p.vy -= 21 * dt;
